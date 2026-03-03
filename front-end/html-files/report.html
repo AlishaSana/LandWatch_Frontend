@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="../css-files/style-report.css">
+  <title>Report</title>
+</head>
+<body>
+
+<header>
+  <div class="logo">LandWatch</div>
+  <nav>
+    <a href="index.html">Map</a>
+    <a href="report.html" class="active">Report</a>
+    <a href="rewards.html">Rewards</a>
+    <a href="data.html">Data</a>
+    <a href="login.html">Login</a>
+  </nav>
+</header>
+
+<main>
+  <main class="page-wrapper">
+
+    <h1 class="report-title">Report a Land Threat</h1>
+    
+    <p>Please complete the form below to submit details about the incident.</p>
+
+    <form id="reportForm" class="report-form" action="#" method="post" enctype="multipart/form-data" novalidate>
+      
+
+      <!-- SECTION 1: Personal Information -->
+
+      <section class="form-section">
+        <h2>1. Personal Information</h2>
+
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" />
+           <span class="error-message"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" />
+          <span class="error-message"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" />
+        </div>
+
+        <div class="form-group">
+          <span>Do you want to remain anonymous?</span>
+          <div class="inline-options">
+            <label>
+              <input type="radio" name="anonymous" value="yes" />
+              Yes
+            </label>
+            <label>
+              <input type="radio" name="anonymous" value="no" checked />
+              No
+            </label>
+          </div>
+        </div>
+
+
+      <!-- SECTION 2 LOCATION OF THE THREAT -->
+      
+        <h2>2. Location of the Threat</h2>
+
+        <div class="form-group">
+          <label for="incidentAddress">Address / Location of the incident <span class="required">*</span> </label>
+          <input type="text" id="incidentAddress" name="incidentAddress"/>
+          <span class="error-message"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="locationType">Type of location <span class="required">*</span> </label>
+          <select id="locationType" name="locationType">
+            <option value="">Please select</option>
+            <option value="forest">Forest area</option>
+            <option value="privateLand">Private land</option>
+            <option value="publicPark">Public park</option>
+            <option value="constructionSite">Construction site</option>
+            <option value="agriculturalLand">Agricultural land</option>
+            <option value="other">Other (please specify below)</option>
+          </select>
+          <span class="error-message"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="locationTypeOther">If "Other", please specify</label>
+          <input type="text" id="locationTypeOther" name="locationTypeOther" />
+        </div>
+
+        <div class="form-group">
+          <label for="landmark">Nearest landmark</label>
+          <input type="text" id="landmark" name="landmark" />
+        </div>
+
+        <div class="form-group">
+          <label for="incidentDate">Date of incident <span class="required">*</span> </label>
+          <input type="date" id="incidentDate" name="incidentDate" />
+          <span class="error-message"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="incidentTime">Time of incident <span class="required">*</span> </label>
+          <input type="time" id="incidentTime" name="incidentTime" />
+          <span class="error-message"></span>
+        </div>
+     
+
+      <!-- SECTION 3 DETAILS OF THE THREAT -->
+
+        <h2>3. Type of Threat</h2>
+
+        <div class="form-group">
+          <label for="activityType">What type of activity are you reporting? <span class="required">*</span></label>
+          <select id="activityType" name="activityType">
+            <option value="">Please select</option>
+            <option value="illegalLandClearing">Illegal land clearing</option>
+            <option value="treeFelling">Tree felling</option>
+            <option value="illegalConstruction">Illegal construction</option>
+            <option value="dumpingWaste">Dumping waste</option>
+            <option value="fireBurning">Fire / burning land</option>
+            <option value="wildlifeDestruction">Wildlife habitat destruction</option>
+            <option value="other">Other (please describe below)</option>
+          </select>
+          <span class="error-message"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="activityOther">If "Other", please describe</label>
+          <input type="text" id="activityOther" name="activityOther" />
+        </div>
+
+        <div class="form-group">
+          <label for="severity">How severe is the threat? <span class="required">*</span> </label>
+          <select id="severity" name="severity">
+            <option value="">Please select</option> 
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+          </select>
+          <span class="error-message"></span>
+        </div>
+
+        <div class="form-group">
+          <span>Is the threat ongoing right now?</span>
+          <div class="inline-options">
+            <label>
+              <input type="radio" name="ongoing" value="yes" />
+              Yes
+            </label>
+            <label>
+              <input type="radio" name="ongoing" value="no" checked />
+              No
+            </label>
+          </div>
+          <span class="error-message"></span>
+        </div>
+    
+
+      <!-- SECTION 4 ADDITIONAL DETAILS -->
+
+        <h2>4. Description of the Incident</h2>
+
+        <div class="form-group">
+          <label for="description">
+            Please provide a detailed description of the incident <span class="required">*</span> </label>
+          <textarea
+            id="description"
+            name="description"
+            rows="6"
+            placeholder="You can include what you saw happening, how long it has been happening, and whether anyone involved is identifiable (e.g., construction workers, company name, vehicle plates)."
+          ></textarea>
+          <span class="error-message"></span>
+        </div>
+      
+        <h2>5. Evidence Upload</h2>
+
+        <div class="form-group">
+          <label for="evidence">
+            Please upload any evidence of the threat (photos, videos, or documents). <span class="required">*</span> </label>
+          <input
+            type="file"
+            id="evidence"
+            name="evidence"
+            multiple
+          />
+          <p class="helper-text">You can select more than one file.</p>
+          <span class="error-message"></span>
+        </div>
+      </section>
+
+      <!-- FORM BUTTONS -->
+      <div class="form-actions">
+        <button type="submit">Submit Report</button>
+        <button type="reset" class="secondary">Clear Form</button>
+      </div>
+    </form>
+
+    <p class="privacy-note">
+       Your report may be shared with local authorities. We will not share your contact 
+       details without your consent.
+    </p>
+  </main>
+</main>
+
+  <!-- SUBMISSION MESSAGE -->
+  <div id="submissionModal" class="modal-overlay">
+    <div class="modal-content">
+      <h2 class="modal-title">Report submitted successfully</h2>
+      <p class="modal-intro">
+        Thank you for helping us protect land and natural habitats.
+      </p>
+
+      <div class="modal-section">
+        <h3>What happens with your report</h3>
+        <ul>
+          <li>Your report has been saved in the LandWatch system with the details you provided.</li>
+          <li>Our staff and partner organisations can use this information together with the map and data tools to monitor land threats.</li>
+          <li>Reports may be used to spot patterns, prioritise high-risk areas and plan investigations.</li>
+        </ul>
+      </div>
+
+      <div class="modal-section">
+        <h3>How authorities may use this information</h3>
+        <ul>
+          <li>Local councils, environmental agencies or trusted NGOs may use these reports to check whether land activity follows planning and environmental rules.</li>
+          <li>They can identify areas at risk of damage or illegal use and decide where to send inspection teams or enforcement officers.</li>
+          <li>If you marked the threat as <strong>High severity</strong>, it may be reviewed first when teams are planning actions.</li>
+        </ul>
+      </div>
+      
+      <div class="modal-section">
+        <h3>What you can do next</h3>
+        <ul>
+          <li>If it’s safe to do so, you can collect more evidence (for example photos taken from a public place) and submit another report later.</li>
+          <li>Avoid putting yourself at risk or confronting anyone involved in the incident.</li>
+          <li>You can return to the map to see areas where other threats have been reported.</li>
+        </ul>
+      </div>
+
+      <div class="modal-actions">
+        <button id="modal-back-map">Back to map</button>
+        <button id="modal-new-report" class="secondary">Submit another report</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js-files/script-report.js"></script>
+</body>
+</html>
+
+<script src="../js-files/script-report.js"></script>
+</body>
+</html>

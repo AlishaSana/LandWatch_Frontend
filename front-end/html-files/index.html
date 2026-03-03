@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="../css-files/style-index.css">
+  <title>Map</title>
+</head>
+<body>
+
+<header>
+  <div class="logo">LandWatch</div>
+  <nav>
+    <a href="index.html" class="active">Map</a>
+    <a href="report.html">Report</a>
+    <a href="rewards.html">Rewards</a>
+    <a href="data.html">Data</a>
+    <a href="login.html">Login</a>
+  </nav>
+</header>
+
+<!--INTRO SECTION-->
+<section id="intro">
+  <h1>Welcome to LandWatch</h1>
+  <p class="intro-text">
+    LandWatch enables users to monitor and report illegal land activities across the world.
+    Use the interactive map to explore real-time community reports, and click on any pin
+    to view key details. You can also open the “Reports” panel to access all submitted cases.
+  </p>
+</section>
+
+<!--toggle button-->
+<button id="toggle-sidebar">☰ Reports</button>
+<!--side bar-->
+<div id="sidebar">
+    <h2>Reported Locations</h2>
+    <!-- ▼▼▼ ADDED FILTER DROPDOWN ▼▼▼ -->
+    <!-- Filter Section -->
+    <div class="filter-section">
+      <button id="filter-toggle">Filter by Type</button>
+      <div id="filter-options">
+        <label><input type="checkbox" value="Illegal Tree Felling"> Illegal Tree Felling</label>
+        <label><input type="checkbox" value="Illegal Construction"> Illegal Construction</label>
+        <label><input type="checkbox" value="Dumping Waste"> Dumping Waste</label>
+        <label><input type="checkbox" value="Illegal Land Clearing"> Illegal Land Clearing</label>
+        <label><input type="checkbox" value="Burning Land"> Burning Land</label>
+        <label><input type="checkbox" value="Wildlife Habitat Destruction"> Wildlife Habitat Destruction</label>
+        <label><input type="checkbox" value="Others"> Others</label>
+      </div>
+    </div>
+    <!-- ▲▲▲ END FILTER DROPDOWN ▲▲▲ -->
+    
+    <ul id="report-list"></ul>
+</div>
+
+<main>
+  <!--search bar -->
+  <input id="pac-input" class="controls" type="text" placeholder="Search a location to view reports"> 
+  
+  <!-- Map container -->
+  <div id="map" style="height: 80vh; width: 100%; margin-top: 0px;"></div>
+
+</main>
+
+<script src="../js-files/script-index.js"></script>
+
+<!-- Wordwide map -->
+<script async
+    src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCp5CwQSqz7y7O126mxugSyb5GBJ0572M8&callback=initMap&libraries=places">
+</script>
+<!--Marker clusterer library-->
+<script src="https://unpkg.com/@googlemaps/markerclusterer/dist/index.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Registration</title>
+    <link rel="stylesheet" href="../css-files/style-login.css">
+    <script src="../js-files/script-login.js"></script>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">LandWatch</div>
+    <nav>
+        <a href="index.html">Map</a>
+        <a href="report.html">Report</a>
+        <a href="rewards.html">Rewards</a>
+        <a href="data.html">Data</a>
+        <a href="login.html">Login</a>
+        <a href="Registration.html" class="active">Register</a>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <form class="center" novalidate>
+
+            <h2>Register</h2>
+
+            <label class="textInput" for="name">Name:</label>
+            <input type="text" id="name" name="name" required maxlength="50"><br><br>
+
+            <label class="textInput" for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label class="textInput" for="password">Password:</label>
+            <input type="password" id="password" name="password" required minlength="8"><br><br>
+
+            <label class="textInput" for="repPassword">Re-type password:</label>
+            <input type="password" id="repPassword" name="repPassword" required minlength="8"><br><br>
+
+            <input type="checkbox" id="buyer" name="buyer" value="buyer">
+            <label for="buyer">I want to buy produce directly from allotment owners.</label><br>
+
+            <input type="checkbox" id="seller" name="seller" value="seller">
+            <label for="seller">I want to sell produce from my allotment.</label><br><br>
+
+            <input type="checkbox" id="tos" name="tos" value="tos" required>
+            <label for="tos">I agree to the <a href="">Terms of Use</a> and <a href="">Privacy Policy</a>.</label>
+            <br><br>
+
+            <input type="button" id="registerButton" value="Register" onclick="submitForm()">
+            <br><br>
+
+            <p>Already have an account? <a href="login.html">Login here</a></p>
+
+        </form>
+
+        <div class="center" id="hiddenSection">
+            <p id="hiddenParagraph"></p>
+        </div>
+    </section>
+</main>
+
+</body>
+</html>

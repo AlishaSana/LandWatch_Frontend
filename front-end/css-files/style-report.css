@@ -1,0 +1,380 @@
+/* 1. BASE LAYOUT */
+
+*{
+    box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #dce0cf;
+  
+}
+
+main {
+  padding: 30px;
+}
+
+/*  Header & navigation Section */
+
+header {
+  width: 100%;
+  background: #1e1e1e;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+}
+
+.logo {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 17px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: white;
+}
+
+nav a.active {
+  color: #009092;
+  font-weight: bold;
+}
+
+
+/* 2. REPORT PAGE LAYOUT */
+
+/* Form card  */
+.page-wrapper {
+  max-width: 700px;
+  margin: 2rem auto 3rem;        /* top/bottom spacing, centered */
+  padding: 2.5rem 2rem;
+  background-color: hsl(180, 15%, 94%);
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(4, 65, 36, 0.877);
+  border-bottom: none;
+}
+
+/* Main title inside the card */
+.report-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #009092;
+  margin-top: 1rem;
+  margin-bottom: 1.2rem;
+  text-align: left;
+}
+
+/* Paragraph under the title */
+.page-wrapper > p {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  text-align: left;
+  color: #4c4e4f;
+}
+
+
+/* 3. FORM STRUCTURE AND SECTIONS */
+
+/* Form class */
+.report-form {
+  width: 100%; /* expand the form to fill the full width of the container */
+}
+
+/* Top-level section wrapper around all fields */
+.form-section {
+  border-top: none;
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+}
+
+/* Reduce space before the FIRST section only */
+.form-section:first-of-type h2 {
+  margin-top: 1.5rem;
+}
+
+/* Section headings: 1. Personal info, 2. Location, etc. */
+.form-section h2 {
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid rgba(0, 144, 146, 0.25); /* soft teal line */
+}
+
+/* Each label + input group */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.25rem;   /* space for label + input + error */
+}
+
+/* Any <label> or <span> inside the class .form-group */
+.form-group label,
+.form-group span {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.form-group label {
+  color: #464747; 
+}
+
+/* Yes/No ratio */
+.inline-options {
+  display: flex;
+  gap: 1.2rem;
+  margin-top: 0.2rem;
+}
+
+.inline-options label {
+  font-weight: 400;
+}
+
+
+/* 4. FORM INPUTS AND HELPER TEXT */
+
+/* Text inputs, selects, and textarea */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="time"],
+select,
+textarea {
+  padding: 0.4rem 0.5rem;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+/* File input */
+input[type="file"] {
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+/* Choose files button */
+input[type="file"]::file-selector-button {
+  background-color: #ececec;
+  color: #000000;
+  border: 1px solid #c9c9c9;
+  padding: 0.45rem 1rem;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-right: 0.75rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+input[type="file"]::file-selector-button:hover {
+  background-color: #d9d9d9;
+}
+
+input[type="file"]::file-selector-button:active {
+  transform: scale(0.98);
+}
+
+/* Text under file input */
+.helper-text {
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: 0.35rem;
+}
+
+/* Radio & checkbox colour */
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: #009092; 
+}
+
+
+/* 5. BUTTONS */
+
+.form-actions {
+  display: flex; /* line up next to each other */
+  gap: 1rem;
+  margin-top: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+/* All buttons from the page */
+button {
+  padding: 0.6rem 1.3rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+/* Submit report button */
+button[type="submit"] {
+  background-color: #009092;
+  color: #ffffff;
+}
+
+/* Clear form button */
+button.secondary {
+  background: transparent;
+  color: #009092;
+  border: 2px solid #009092;
+  font-weight: 500;
+}
+
+
+/* 6. VALIDATION STYLE */
+
+/* Red asterisk for required fields */
+.required {
+  color: #c0392b;
+  margin-left: 4px;
+}
+
+/* Error text */
+.error-message {
+  color: #c0392b;
+  font-size: 0.9rem;
+  margin-top: 4px;
+  display: block;
+}
+
+/* Red border for fields with errors */
+.input-error {
+  border-color: #c0392b !important;
+  outline-color: #c0392b;
+}
+
+/* 7. SUBMITTED  MESSAGE */
+
+/* Dark overlay behind modal */
+.modal-overlay {
+  position: fixed;
+  inset: 0;                     /* top, right, bottom, left: 0 */
+  background: rgba(0, 0, 0, 0.45);
+  display: none;                /* hidden by default */
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+/* Show overlay when JS adds .open */
+.modal-overlay.open {
+  display: flex;
+}
+
+/* Outer modal card */
+.modal-content {
+  background: #ffffff;
+  max-width: 720px;
+  width: 95%;
+  max-height: 85vh;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  overflow: hidden;             /* keeps rounded corners when inner scrolls */
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+/* Inner scrollable area (wrap all text sections in .modal-inner) */
+.modal-content {
+  padding: 1.8rem 2rem 1.2rem;
+  overflow-y: auto;
+}
+
+/* Modal heading & intro */
+.modal-title {
+  font-size: 1.6rem;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  color: #009092;
+}
+
+.modal-intro {
+  margin-top: 0;
+  margin-bottom: 1.25rem;
+  font-size: 0.98rem;
+}
+
+/* Sections inside modal */
+.modal-section {
+  margin-top: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.modal-section h3 {
+  font-size: 1rem;
+  margin: 0 0 0.3rem;
+}
+
+.modal-section ul {
+  padding-left: 1.2rem;
+  margin: 0;
+}
+
+.modal-section li {
+  font-size: 0.95rem;
+  margin-bottom: 0.35rem;
+}
+
+/* Buttons at the bottom of the modal */
+.modal-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-left: 0.5rem;   
+  margin-top: 1rem;
+  justify-content: flex-start; 
+}
+
+#modal-back-map {
+  background-color: #009092;
+  color: #ffffff;
+}
+
+/* Reuse secondary style inside modal */
+.modal-actions .secondary {
+  padding: 0.6rem 1.3rem;
+}
+
+/* 8. Responsive tweaks */
+
+@media (max-width: 600px) {
+  .inline-options {
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .form-actions button {
+    width: 100%;
+  }
+
+  .modal-content {
+    max-width: 95%;
+  }
+
+  .privacy-note {
+    font-size: 0.85rem;
+    color: #333;
+    margin-top: 1rem;
+  }
+}

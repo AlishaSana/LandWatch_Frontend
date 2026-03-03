@@ -1,0 +1,44 @@
+* {
+    box-sizing: border-box;
+}
+header {
+  width: 100%;
+  background: #1e1e1e;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+nav a {
+  color: #ddd;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 17px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: white;
+}
+
+nav a.active {
+  color: #009092;;
+  font-weight: bold;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #dce0cf;
+}
+
+main {
+  padding: 30px;
+}
